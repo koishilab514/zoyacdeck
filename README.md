@@ -55,6 +55,17 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.0.11 (2026-12-01)
+
+- New Highlight recording button (editor > Other). While it's on, it keeps the most recent moments, and pressing it saves the last 30 seconds, 1 minute or 2 minutes right away. No need to start recording beforehand.
+  - Choose the highlight source from right-click: a picked app (like a game) or the whole monitor. While the picked app is closed, nothing is kept and the graphics card isn't used.
+  - While highlight recording or window recording is running, Zoyacdeck's own windows (settings, menus, the panel) stay out of the video. You still see them on screen.
+- New Manage startup programs button (editor > Other, or right-click > Windows). Just pick a program and it starts when the PC turns on — no need to find the startup folder.
+  - Remove added programs from the same menu. Only the shortcut goes to the Recycle Bin, so you can restore it.
+  - "Turn on / off" opens the Windows Settings page that lists every startup program.
+- New Windows settings button. Opens a Settings page you use often (Display, Sound, Bluetooth, Windows Update …) in one press.
+- Timer and stopwatch: new option "Double-click the slot to reset" in the editor. It's off by default, because a quick double press while pausing would lose the elapsed time. Right-click > "Reset timer" still works as before.
+
 ### 1.0.10 (2026-11-28)
 
 - Added a copyright notice to the instructions (README) and to the exe's file properties. Nothing else has changed.
