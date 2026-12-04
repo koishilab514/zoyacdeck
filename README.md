@@ -55,6 +55,10 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.0.12 (2026-12-04)
+
+- Fixed: opening a desktop shortcut from a button could make the opened app save files like settings.json on your desktop. Shortcuts now open in their "Start in" folder, or in the app's own folder.
+
 ### 1.0.11 (2026-12-01)
 
 - New Highlight recording button (editor > Other). While it's on, it keeps the most recent moments, and pressing it saves the last 30 seconds, 1 minute or 2 minutes right away. No need to start recording beforehand.
