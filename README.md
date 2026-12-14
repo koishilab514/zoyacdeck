@@ -55,6 +55,10 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.1.1 (2026-12-14)
+
+- Fixed **Hide in full screen** not working on a monitor whose display scale differs from the main monitor. Full-screen videos in Chrome and other apps now hide the panel and small icon on that monitor.
+
 ### 1.1.0 (2026-12-14)
 
 - The small icon is now **Zoyako**, the Zoyacdeck mascot. When you shrink the panel to the small icon, Zoyako walks along the taskbar, hops along in the direction it's heading, sometimes sticks to the screen edge with its moss and climbs up, and naps when left alone.
