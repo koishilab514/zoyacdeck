@@ -55,6 +55,11 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.1.2 (2026-12-14)
+
+- Fixed **Update** restarting the old version (since 1.0.13). The new file was downloaded, but the old one was started again.
+- When updating from 1.1.1 or earlier, the old version may start once more. If so, right-click the tray icon → Exit, then run `Zoyacdeck.exe` in the program folder yourself. Updates work normally after that.
+
 ### 1.1.1 (2026-12-14)
 
 - Fixed **Hide in full screen** not working on a monitor whose display scale differs from the main monitor. Full-screen videos in Chrome and other apps now hide the panel and small icon on that monitor.
