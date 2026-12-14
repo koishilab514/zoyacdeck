@@ -1,4 +1,4 @@
-**English** | [日本語](README.ja.md)
+﻿**English** | [日本語](README.ja.md)
 
 # Zoyacdeck
 
@@ -54,6 +54,12 @@ Copyright © 2026 koishi514. All rights reserved.
 Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decompile it to reuse its code, without permission.
 
 ## Changelog
+
+### 1.1.0 (2026-12-14)
+
+- The small icon is now **Zoyako**, the Zoyacdeck mascot. When you shrink the panel to the small icon, Zoyako walks along the taskbar, hops along in the direction it's heading, sometimes sticks to the screen edge with its moss and climbs up, and naps when left alone.
+- **Double-click** Zoyako to bring the panel back. Click once to pet it, or drag to pick it up and drop it. The right-click menu also has Wave and Take a nap.
+- Settings > Hiding > **Small icon look** switches back to the picture (logo or your own) and sets Zoyako's size. If you already chose your own icon picture, it stays.
 
 ### 1.0.13 (2026-12-14)
 
