@@ -55,6 +55,14 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.0.13 (2026-12-14)
+
+- New option **Hide in full screen** (on by default): while a video or game is full screen, the panel and the small icon on that monitor go behind it, and come back when full screen ends. Turn it off from the tray menu or Settings > Always on top.
+- The output device button now shows a picture for each kind of device: speakers, headphones, headset (with mic) or monitor (HDMI/DisplayPort). It reads the device type from Windows instead of guessing from the name.
+- If one button switches between two devices of the same kind (two speakers, say), a small 1 or 2 in the corner shows which one is on, even with names hidden.
+- New button **Codex limits** (Info): shows how much of your Codex 5-hour and weekly limits you've used, with bars. It only reads the Codex log on your PC, so no internet or sign-in is needed. Hover to see when each limit resets.
+- Fixed: moving the app to another folder while it was running kept saving settings in the old folder (for example, the desktop). Settings now go to the new folder.
+
 ### 1.0.12 (2026-12-04)
 
 - Fixed: opening a desktop shortcut from a button could make the opened app save files like settings.json on your desktop. Shortcuts now open in their "Start in" folder, or in the app's own folder.
