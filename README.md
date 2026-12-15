@@ -26,6 +26,8 @@ Get `Zoyacdeck-<version>.zip` from **[the latest release](https://github.com/koi
 - **Widgets**: clocks, date, CPU / GPU / RAM usage, timer and stopwatch, scheduled PC shutdown, a memo calendar and monitor brightness.
 - **Video**: play your own video files in a tile, on repeat.
 - **Customize**: 5 color themes, your own pictures or animated GIFs on buttons, a background picture, up to 3 pages.
+- **Button styles** let you customize individual buttons or the entire panel with skins, motion, sounds and PNG/GIF stickers. Save designs as themes.
+- **File basket** collects files from multiple folders for copying or moving.
 
 ## Good to know
 
@@ -54,6 +56,21 @@ Copyright © 2026 koishi514. All rights reserved.
 Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decompile it to reuse its code, without permission.
 
 ## Changelog
+
+### 1.2.0 (2026-12-15)
+
+- Choose from seven **button skins** with **Style all buttons** or right-click a button and select **Style this button**. Pick colors, hover and click effects, motion intensity and speed. **Button opacity over background** also adjusts the skins.
+- Try built-in sounds or select your own MP3 or WAV. Click and hover sounds start off. Use **Button effects** to mute all buttons or pause motion.
+- Right-click the panel and choose **My themes · Save & share** to save backgrounds, stickers, button pictures, skins, effects, sounds and fonts in a `.zoyactheme` file. Choose original, optimized or compact images. Preview styles before applying and optionally import the layout. You can undo the last theme before closing or changing buttons.
+- **Before sharing**, check pictures and custom audio. Selected MP3 and WAV files are included even when muted. Button names, commands, basket paths and notes stay private.
+- Use **Edit stickers** to move, resize, rotate and layer PNGs and GIFs. Rotate panel backgrounds in 1° steps or turn them by 90° or 180°. Selecting the same picture again reuses the stored copy.
+- Choose **Edit → Button label** to show or hide individual names. Larger buttons keep text and icons inside the skin.
+- Add a **File basket** from the Windows menu. Drop files from different folders onto it, then drag the basket to Explorer to copy. Click to review files or confirm a move. Clearing the list leaves originals in place.
+
+- New **time alarm** for timers. Pick a time such as 1:30 PM and the alert plays at that time. If the time has already passed, it plays tomorrow.
+- Turn on **every day** to have it play at the same time each day. Press the slot on the panel to turn it on or off.
+- Add one from right-click on an empty slot → Clocks & info → **Alarm at a set time**, or change a timer's type in its edit window.
+- Larger **Clocks & info** slots now show larger text for clocks, dates, timers, stopwatches, time alarms and scheduled shutdowns. CPU, GPU, RAM and Codex usage numbers and bars scale up together.
 
 ### 1.1.2 (2026-12-14)
 
