@@ -1,4 +1,4 @@
-﻿**English** | [日本語](README.ja.md)
+**English** | [日本語](README.ja.md)
 
 # Zoyacdeck
 
@@ -56,6 +56,14 @@ Copyright © 2026 koishi514. All rights reserved.
 Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decompile it to reuse its code, without permission.
 
 ## Changelog
+
+### 1.5.0 (2026-12-17)
+
+- Choose **Forest**, **Starry Night** or **Café** in **Settings → Style → Recommended presets**. Search settings by preset name.
+- See cover art, the track title and live audio visualization together on the **Music card**.
+- Use **Save panel…** and **Load preset…** to move all pages, button actions and artwork together. Keep files marked private on your Windows account.
+- Applying a full preset replaces all pages after an automatic backup. Use **Restore backup…** to get your previous panel back. Updating alone keeps your layout.
+- Café artwork stays aligned when you resize buttons or change display scaling. Improved translations and preset image loading on other PCs.
 
 ### 1.4.0 (2026-12-16)
 
