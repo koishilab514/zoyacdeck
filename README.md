@@ -57,6 +57,12 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.3.0 (2026-12-16)
+
+- Right-click an empty slot and choose **Windows → Clipboard shelf**. Open it and select **Start collecting** to preview and copy text and images again. Pin text, pause collection or clear the shelf. The app remembers whether collection was on.
+- The shelf keeps up to 30 items (about 64 MB before encoding) across restarts, encrypted locally for your Windows account. Anyone using that account can open the shelf.
+- Fixed an outline that stayed on the audio output button after switching devices. Dialogs now use the Zoyacdeck icon consistently.
+
 ### 1.2.0 (2026-12-15)
 
 - Choose from seven **button skins** with **Style all buttons** or right-click a button and select **Style this button**. Pick colors, hover and click effects, motion intensity and speed. **Button opacity over background** also adjusts the skins.
