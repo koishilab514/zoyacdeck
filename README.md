@@ -57,6 +57,16 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.4.0 (2026-12-16)
+
+- Search settings and button actions by category or keyword. The button preview and save controls stay in view while you scroll. Drag the slider handle to adjust a value.
+- The media bar shows cover art when available. Choose bars, a waveform or dots in **Settings → Sound**. The visualizer stays off the background.
+- Add **Media → Music visualizer** to show the default audio output in its own button. Press it to change the display style.
+- **Settings → Style** adds time-of-day colors, seasonal effects and optional weather effects. Choose a city for rain and snow.
+- **Tools → Weather** shows the temperature and conditions even when the background is off. Press for details and the last update time. Shared themes include visual effects but omit the city.
+- Search 737 stations in South Korea by location or station number. Check the address to distinguish nearby stations.
+- The Korea Meteorological Administration (KMA) provides observed temperatures. When conditions are missing, the button uses a KMA forecast for clear skies, clouds, rain, snow or mixed rain and snow. Press the button to check whether it used a forecast. Some stations show only the temperature.
+
 ### 1.3.0 (2026-12-16)
 
 - Right-click an empty slot and choose **Windows → Clipboard shelf**. Open it and select **Start collecting** to preview and copy text and images again. Pin text, pause collection or clear the shelf. The app remembers whether collection was on.
