@@ -57,6 +57,13 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.6.0 (2026-12-18)
+
+- Open **Tools → Weather** to search 916 stations in Japan and 737 in South Korea by place name or station number. Japanese stations also support kana and English names.
+- In Japan, the button and background use [JMA AMeDAS observations](https://www.jma.go.jp/bosai/amedas/). When a station reports only temperature, the icon and effects summarize the [regional forecast for the day](https://www.jma.go.jp/bosai/forecast/). Press the button to read the original forecast and its issue time.
+- Weather now supports Japan and South Korea only. Your station stays on your PC. If you selected one of the 12 discontinued cities, weather turns off until you choose a supported location.
+- If no conditions or forecast are available, the button shows only the measured temperature. If the temperature is missing, it shows **Unavailable**.
+
 ### 1.5.0 (2026-12-17)
 
 - Choose **Forest**, **Starry Night** or **Café** in **Settings → Style → Recommended presets**. Search settings by preset name.
