@@ -57,6 +57,23 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 1.7.0 (2026-12-20)
+
+- Add **Windows → Image editor** to crop, rotate, flip or resize a picture. Drop a file on the button or right-click it and choose **Open clipboard image**. Copy the result or save it as PNG, JPG or BMP.
+- Adjust button pictures, stickers, calendar backgrounds and mini icons before placing them. **Apply** saves a separate copy. Animated GIFs skip this step to preserve motion.
+- In **Style this button**, preview the actual icon on each skin. Use **Icon color…** to set the built-in icon and text color or **Auto** for contrast. The sound panel button now shows three sliders and the name **Volume mixer**.
+- Give pages short names in **Settings → Panel → Page names**. In **Settings → Style → Panel background picture**, choose **Set background for this page** to adjust its picture independently, even on pages of the same width. Choose **Use shared background** to go back.
+- Full presets now restore page names, individual layouts and page backgrounds. Save a fresh preset with this version to include pictures on wider pages when saving from a narrower one.
+- Keyboard and mouse settings have distinct icons. Choose **Keyboard (repeat rate)** to open Windows keyboard properties.
+
+- **Different size on each page**: in Settings → Panel, give each page its own number of columns and rows. The panel resizes when you switch pages.
+- The style from **Style all buttons** now also applies to the page, hide and update boxes at the right edge, including click and hover sounds. Turn off **Also style the page, hide and update boxes** to keep the original look.
+- Audio device buttons: the device in use shows a music note and the others are dimmed. When a button switches to one device, you can pick its icon (speakers, earphones, headset, monitor), and buttons with the same icon are numbered 1, 2 …
+- The music visualizer reacts only to the program playing music, so game and notification sounds don't move it. Choose **All sounds** under **Sound to react to** for the old behavior.
+- Visualizer bars scale to the music, so loud songs reach near the top.
+- Visualizer buttons: Waveform and Dots are replaced by **LED** (rainbow segmented bars) and **Circle** (the album cover pulses with the bass, surrounded by three rainbow rings). The media bar keeps plain bars.
+- **Rename output devices**: in Settings → Sound, type a new name next to a device and press **Rename** or Enter. It changes the name in Windows, so other programs show it too.
+
 ### 1.6.0 (2026-12-18)
 
 - Open **Tools → Weather** to search 916 stations in Japan and 737 in South Korea by place name or station number. Japanese stations also support kana and English names.
