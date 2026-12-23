@@ -1,6 +1,6 @@
 # Zoyacdeck Privacy Policy
 
-Last updated: December 16, 2026
+Last updated: December 23, 2026
 
 [English](#english) · [한국어](#한국어) · [日本語](#日本語)
 
