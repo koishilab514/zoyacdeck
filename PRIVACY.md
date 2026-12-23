@@ -28,7 +28,7 @@ The shelf keeps up to 30 items (about 64 MB before encryption). Zoyacdeck encryp
 
 ### When the app goes online
 
-- While the weather button or background is in use, the app normally checks the weather every 30 minutes. For South Korea, it downloads nationwide observations and forecasts from messandra.com without sending your selected location. For other countries or if Korean data is unavailable, it sends the selected city or station coordinates to [Open-Meteo](https://open-meteo.com/). It does not request your device location or include the selected location in shared themes.
+- While the weather button or background is in use, the app normally checks the weather every 30 minutes. For South Korea, it downloads nationwide observations and forecasts from messandra.com without sending your selected location. Japan uses the same approach for JMA AMeDAS observations and regional forecasts. Only Korea and Japan are supported. It does not request your device location or include the selected location in shared themes.
 - When you add a website button, the app downloads that website's icon from the website itself.
 - When you choose to download ffmpeg for recording, it is downloaded from gyan.dev or GitHub.
 - The version from GitHub checks GitHub for new versions. The Microsoft Store version does not; the Store handles updates.
@@ -67,7 +67,7 @@ Zoyacdeck은 koishi514가 만든 무료 윈도우 버튼 패널이에요. 이 �
 
 ### 인터넷에 접속할 때
 
-- 날씨 버튼이나 날씨 배경을 사용하는 동안 보통 30분마다 날씨를 확인해요. 한국 지역은 선택한 지역명을 보내지 않고 messandra.com에서 기상청 전국 관측·예보 자료를 받아요. 해외 지역이거나 국내 자료를 받지 못하면 선택한 도시 또는 관측소의 좌표를 [Open-Meteo](https://open-meteo.com/)에 보내요. 기기의 현재 위치를 요청하지 않으며 공유 테마에는 선택한 지역을 포함하지 않아요.
+- 날씨 버튼이나 날씨 배경을 사용하는 동안 보통 30분마다 날씨를 확인해요. 한국 지역은 선택한 지역명을 보내지 않고 messandra.com에서 기상청 전국 관측·예보 자료를 받아요. 일본도 같은 방식으로 일본 기상청 아메다스 관측 자료와 지역 예보를 받아요. 한국과 일본만 지원해요. 기기의 현재 위치를 요청하지 않으며 공유 테마에는 선택한 지역을 포함하지 않아요.
 - 웹 사이트 버튼을 넣으면 그 사이트에서 아이콘을 받아요.
 - 녹화용 ffmpeg 받기를 누르면 gyan.dev 또는 GitHub에서 받아요.
 - GitHub에서 받은 버전은 GitHub에서 새 버전을 확인해요. Microsoft Store 버전은 확인하지 않고 스토어가 업데이트해요.
@@ -106,7 +106,7 @@ Zoyacdeck は koishi514 が作った Windows 用の無料ボタンパネルで�
 
 ### インターネットに接続するとき
 
-- 天気ボタンや天気連動の背景を使用中は、通常30分ごとに天気を確認します。韓国の地域では、選択した地域を送信せずに messandra.com から韓国気象庁の全国の観測・予報データを取得します。韓国以外の地域や韓国のデータを取得できない場合は、選択した都市または観測所の座標を [Open-Meteo](https://open-meteo.com/) に送信します。端末の現在地は取得せず、共有テーマにも選択した地域は含めません。
+- 天気ボタンや天気連動の背景を使用中は、通常30分ごとに天気を確認します。韓国の地域では、選択した地域を送信せずに messandra.com から韓国気象庁の全国の観測・予報データを取得します。日本も同様に気象庁のアメダス観測値と地域予報を取得します。日本と韓国のみ対応しています。端末の現在地は取得せず、共有テーマにも選択した地域は含めません。
 - Web サイトのボタンを追加すると、そのサイトからアイコンを取得します。
 - 録画用の ffmpeg の入手を選ぶと、gyan.dev または GitHub からダウンロードします。
 - GitHub 版は GitHub で新しいバージョンを確認します。Microsoft Store 版は確認せず、更新はストアが行います。
