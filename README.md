@@ -57,6 +57,18 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.0.1 (2026-12-23)
+
+- **Common area**: an empty space beside your buttons that every page shares. Put a picture or an animated GIF there, and it keeps playing while you switch pages. Turn it on in **Settings → Style → Common area settings…**. Choose left or right and a width from 90 to 220 px. Your buttons stay the same and the panel gets wider. It is off until you turn it on, so updating alone changes nothing.
+- **Decorations**: press **Edit decorations** in the common area window to place several PNG, JPG or GIF pictures in front of or behind the main picture. Drag them or use the arrow keys, change the order, size and opacity, pause a GIF, or press **Duplicate** to copy one with its settings. Nothing changes on the panel until you press **Apply**.
+- **White glass**: a new bright skin in **Style all buttons** and **Style this button**, with navy icons and its own soft hover and press effects.
+- **Themes carry the common area**: themes, full presets and backups now include it. Files without common area information leave your current one as it is. The three recommended presets keep it too.
+- **Keep your app color**: the window that opens before you apply Forest, Starry Night or Café has **Keep current app color**. It is on by default. Turn it off to use the color that comes with the preset.
+- **See what you share**: the **Save theme** window lists the pictures and sounds that go into the file. Hidden common area pictures are left out unless you add them. Photo locations and the author or album tags in sounds are removed. Themes you saved with an older version still have those details, so save them again before sharing. Check recordings and pictures yourself for anything private.
+- **Damaged files are refused**: a theme with missing or altered pictures is not applied, and your panel stays as it was.
+- **Small screens and high display scaling**: the theme, file basket and picture editing windows now fit the screen, scroll when needed and always show their buttons.
+- Themes that use the common area open only in 2.0.0 or later.
+
 ### 1.7.0 (2026-12-20)
 
 - Add **Windows → Image editor** to crop, rotate, flip or resize a picture. Drop a file on the button or right-click it and choose **Open clipboard image**. Copy the result or save it as PNG, JPG or BMP.
