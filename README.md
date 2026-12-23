@@ -57,6 +57,15 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.1.0 (2026-12-24)
+
+- **Two new presets, Starfall and Above the Clouds**: a purple night sky and a bright blue sky, each with its own frame, decorations and media bar. An animated star or cloud spirit sits beside your buttons. Choose them in **Settings → Style → Recommended presets**. Applying a preset replaces your panel after an automatic backup.
+- **Make them yours**: in **Settings → Style → Common area settings…**, swap the spirit for your own picture or GIF, move the space to the right, or hide and move the decorations. Each preset remembers its own changes, and your regular common area stays as it is.
+- **Night glass**: a new dark see-through skin in **Style all buttons** and **Style this button**. The original Glass is unchanged.
+- **Ring gauge for timers**: edit a timer button and set **Timer display** to **Ring gauge**. The ring shrinks with the time left, and you can pick from five colors.
+- The three earlier presets and your current panel look the same after updating.
+- Themes and presets that use the new presets or Night glass open only in 2.1.0 or later.
+
 ### 2.0.1 (2026-12-23)
 
 - **Common area**: an empty space beside your buttons that every page shares. Put a picture or an animated GIF there, and it keeps playing while you switch pages. Turn it on in **Settings → Style → Common area settings…**. Choose left or right and a width from 90 to 220 px. Your buttons stay the same and the panel gets wider. It is off until you turn it on, so updating alone changes nothing.
