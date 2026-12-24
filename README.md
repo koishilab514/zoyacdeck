@@ -57,6 +57,15 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.1.1 (2026-12-24)
+
+- **New GIF maker**: cut out just the part you want from a recording, a highlight or any video file, and save it as a GIF or a short MP4. Choose the size, smoothness and speed, or let it stay under 10 MB automatically. You can also cover names or chat with a mosaic, and save any frame as a full-size PNG.
+- **Fixed**: the **Video** button couldn't play files when the file or folder name had non-English characters.
+- **Mosaic and stickers in the Image editor**: drag over a name to hide it, or add built-in stickers and your own pictures, then resize and rotate them.
+- **Highlight recording is easier to turn off**: hold the button for about a second, or use the new switch in **Settings → Record**.
+- **A sound plays when a highlight is saved.** Turn it off with **Play a sound when saved** in **Settings → Record**.
+- **Save folder in the button editor**: open or change it right where you edit Record, Highlight recording and Screen capture buttons.
+
 ### 2.1.0 (2026-12-24)
 
 - **Two new presets, Starfall and Above the Clouds**: a purple night sky and a bright blue sky, each with its own frame, decorations and media bar. An animated star or cloud spirit sits beside your buttons. Choose them in **Settings → Style → Recommended presets**. Applying a preset replaces your panel after an automatic backup.
