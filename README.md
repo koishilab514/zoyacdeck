@@ -57,6 +57,19 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.2.0 (2026-12-25)
+
+- **Redesigned Settings and button editor**: Settings are grouped into clear boxes, with a new **Themes** menu for presets, your themes and backups. In the button editor, pick a type by its picture and watch the preview as you make changes.
+- **The smaller windows match the new design too**: My themes, button styles, the image editor, the file basket, clipboard history, sound, the calendar and confirmation messages now look like the settings window.
+- **Recommended presets window**: compare all five presets side by side with a large preview, and choose whether to keep your app color before applying.
+- **Open folders inside the deck**: turn on **Open inside the deck** when editing a Folder button. The folder opens in a small window that matches your deck theme, as icons or as a list, sorted by name or newest first.
+- **Folder window background**: put your own picture or a screen capture behind folder windows in **Settings → Style → Folder window background**.
+- **Windows remember where you put them**: Settings, the button editor, themes, sound, calendar and other deck windows reopen where you last dragged them, even after a restart. Reset them in **Settings → General → Window positions**.
+- **Deck windows stay with the panel**: windows you open from the deck now move in front of or behind other programs together with the panel.
+- **Fixed**: some program and folder icons had oddly colored edges.
+- **Fixed**: button icons looked jagged in the Above the Clouds preset.
+- **Fixed**: the clipboard history, button style, theme and other windows had white fields and scroll bars that ignored your app color. Text on disabled buttons is easier to read too.
+
 ### 2.1.1 (2026-12-24)
 
 - **New GIF maker**: cut out just the part you want from a recording, a highlight or any video file, and save it as a GIF or a short MP4. Choose the size, smoothness and speed, or let it stay under 10 MB automatically. You can also cover names or chat with a mosaic, and save any frame as a full-size PNG.
