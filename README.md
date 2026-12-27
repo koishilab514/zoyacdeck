@@ -57,6 +57,12 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.2.1 (2026-12-27)
+
+- **Program volume is remembered for each output device**: set it once on your earphones, headset and speakers, and each one keeps its own level when you switch back.
+- **Fixed**: after switching output devices and back, a program's volume could show as 100, and changing it on one device also changed it on the others.
+- The **Sound panel** is now called **Volume mixer** everywhere.
+
 ### 2.2.0 (2026-12-25)
 
 - **Redesigned Settings and button editor**: Settings are grouped into clear boxes, with a new **Themes** menu for presets, your themes and backups. In the button editor, pick a type by its picture and watch the preview as you make changes.
