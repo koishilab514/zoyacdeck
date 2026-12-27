@@ -23,7 +23,7 @@ Get `Zoyacdeck-<version>.zip` from **[the latest release](https://github.com/koi
 - **Record**: record the whole monitor, an area or a window, with just that program's sound if you like. GPU encoding keeps games smooth.
 - **Capture**: area or window screenshots, saved as PNG and copied to the clipboard.
 - **Shortcuts**: a button that presses a keyboard shortcut (Ctrl+S, Ctrl+Z, F5 and so on) in the window you're using. Handy for editing and document programs.
-- **Widgets**: clocks, date, CPU / GPU / RAM usage, timer and stopwatch, scheduled PC shutdown, a memo calendar and monitor brightness.
+- **Widgets**: clocks, date, CPU / GPU / RAM usage, wireless device battery, timer and stopwatch, scheduled PC shutdown, a memo calendar and monitor brightness.
 - **Video**: play your own video files in a tile, on repeat.
 - **Customize**: 5 color themes, your own pictures or animated GIFs on buttons, a background picture, up to 3 pages.
 - **Button styles** let you customize individual buttons or the entire panel with skins, motion, sounds and PNG/GIF stickers. Save designs as themes.
@@ -56,6 +56,11 @@ Copyright © 2026 koishi514. All rights reserved.
 Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decompile it to reuse its code, without permission.
 
 ## Changelog
+
+### 2.2.2 (2026-12-28)
+
+- New button **Wireless battery** (Tools): shows how much battery your wireless mouse, keyboard or headset has left. It turns red at 20% or less and shows a bolt while charging. See several devices in one slot, or pick one to show it larger.
+- Some wireless mice are read directly. For other devices, run the free app [HaloBattery](https://github.com/HeyOkay/HaloBattery) (2.0 or newer) and turn on **Status file for other apps** in its **Settings > Advanced**.
 
 ### 2.2.1 (2026-12-27)
 
