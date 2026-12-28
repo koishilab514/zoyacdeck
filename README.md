@@ -25,7 +25,7 @@ Get `Zoyacdeck-<version>.zip` from **[the latest release](https://github.com/koi
 - **Shortcuts**: a button that presses a keyboard shortcut (Ctrl+S, Ctrl+Z, F5 and so on) in the window you're using. Handy for editing and document programs.
 - **Widgets**: clocks, date, CPU / GPU / RAM usage, wireless device battery, timer and stopwatch, scheduled PC shutdown, a memo calendar and monitor brightness.
 - **Video**: play your own video files in a tile, on repeat.
-- **Customize**: 5 color themes, your own pictures or animated GIFs on buttons, a background picture, up to 3 pages.
+- **Customize**: 6 color themes, your own pictures or animated GIFs on buttons, a background picture, up to 3 pages.
 - **Button styles** let you customize individual buttons or the entire panel with skins, motion, sounds and PNG/GIF stickers. Save designs as themes.
 - **File basket** collects files from multiple folders for copying or moving.
 
@@ -56,6 +56,17 @@ Copyright © 2026 koishi514. All rights reserved.
 Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decompile it to reuse its code, without permission.
 
 ## Changelog
+
+### 2.2.3 (2026-12-28)
+
+- Two new presets, **Cherry Blossom Day** and **Graphite**. Their media bars show the playback position, and you can drag it to seek when the player supports it.
+- When you choose a recommended preset, you can now **keep your buttons and change only the look**. This is on by default. Turn it off to replace the buttons too, as before.
+- **Theme parts**: mix the background, outer frame, media bar, volume track and knob, music cover, decorations, platform and spirit of the official themes one by one. Open it in Settings → Style → Open theme parts. Only the preview changes until you press Apply, and your buttons stay where they are.
+- **12 photo frames** for pictures and GIFs in the common area. Choose Image / GIF in the common area window, then Photo frame. You can zoom and move the photo inside its frame.
+- A **digital clock** for the common area. It works with every theme.
+- New app color **Matte black**, and new button skins **Hanji** and **Graphite**.
+- Themes that use the new skins, the digital clock or a photo frame open only in 2.2.3 or later.
+- New option in Settings → General: **Double-click the tray icon to open Settings**. Turn it off if you don't want a double-click to open Settings. It is on by default.
 
 ### 2.2.2 (2026-12-28)
 
