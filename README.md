@@ -23,7 +23,7 @@ Get `Zoyacdeck-<version>.zip` from **[the latest release](https://github.com/koi
 - **Record**: record the whole monitor, an area or a window, with just that program's sound if you like. GPU encoding keeps games smooth.
 - **Capture**: area or window screenshots, saved as PNG and copied to the clipboard.
 - **Shortcuts**: a button that presses a keyboard shortcut (Ctrl+S, Ctrl+Z, F5 and so on) in the window you're using. Handy for editing and document programs.
-- **Widgets**: clocks, date, CPU / GPU / RAM usage, wireless device battery, timer and stopwatch, scheduled PC shutdown, a memo calendar and monitor brightness.
+- **Widgets**: clocks, date, CPU / GPU / RAM usage, wireless device battery, Caps Lock and input language indicators, timer and stopwatch, scheduled PC shutdown, a memo calendar and monitor brightness.
 - **Video**: play your own video files in a tile, on repeat.
 - **Customize**: 6 color themes, your own pictures or animated GIFs on buttons, a background picture, up to 3 pages.
 - **Button styles** let you customize individual buttons or the entire panel with skins, motion, sounds and PNG/GIF stickers. Save designs as themes.
@@ -56,6 +56,15 @@ Copyright © 2026 koishi514. All rights reserved.
 Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decompile it to reuse its code, without permission.
 
 ## Changelog
+
+### 2.2.4 (2026-12-30)
+
+- New button **Caps Lock indicator** (Tools): shows at a glance whether Caps Lock is on, handy if your keyboard has no Caps Lock light. Pressing it does nothing.
+- New button **Input language indicator** (Tools): shows the input language of the window you're using, including whether a Korean, Japanese or Chinese input method is on. For programs running as administrator, only the language is shown.
+- The Wireless battery button editor now has **Get HaloBattery**. It opens the official download page in your browser, with setup steps below it.
+- Fixed: right after you turned off always on top, the panel could stay in front of the window you were using.
+- Fixed: the panel could stay in front of programs running as administrator, such as Task Manager.
+- Fixed: in **Cherry Blossom Day** and **Graphite**, the volume mixer button showed a speaker icon. It now shows sliders, like in the other themes.
 
 ### 2.2.3 (2026-12-28)
 
