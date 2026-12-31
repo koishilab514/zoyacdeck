@@ -57,6 +57,16 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.3.1 (2026-12-31)
+
+- **Button transparency**: set it from 0 to 100% for the whole panel in **Style all buttons**, or for one button in **Style this button**. **Original value** goes back to the skin's own setting.
+- The skin list in both windows now also shows **buttons from other themes** and **from presets you downloaded**.
+- Button icons, page numbers and timers are now centered properly.
+- Rounded frame corners look smoother, without jagged edges.
+- Support for an **outside media bar** that sits below the panel as a separate piece. It appears with official presets that use it. If Button size is set to **Custom**, drag the bottom edge of the media bar to resize the buttons.
+- **Info widgets** such as clocks, weather and hardware usage can have their own shape and spacing when an official preset includes them.
+- Support for new official presets that use these features (format 5). You need this version to download upcoming format 5 presets.
+
 ### 2.3.0 (2026-12-31)
 
 - The recommended presets window has a new **Official downloads** tab. Pick only the new presets you want and download them separately. Cherry Blossom Day, Graphite, Starfall and Above the Clouds stay built in.
