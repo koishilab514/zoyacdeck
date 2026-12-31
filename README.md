@@ -57,6 +57,22 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.3.0 (2026-12-31)
+
+- The recommended presets window has a new **Official downloads** tab. Pick only the new presets you want and download them separately. Cherry Blossom Day, Graphite, Starfall and Above the Clouds stay built in.
+- The first downloadable preset will be **Quiet Aquarium**. It isn't included in the app. It will appear in this tab once it's released, and you can download it then.
+- Downloading a preset doesn't change your panel. **Apply the design only** keeps your buttons, their places, shortcuts, program paths, timers and alarms. **Apply everything** also replaces buttons and layout, and asks you first.
+- Downloaded presets work offline. You can update them when a new version comes out, or delete and download them again.
+- Use the background, buttons, media bar and decorations of a downloaded preset in other themes. Pick them one by one in **Theme parts**.
+- **The common area is remembered separately for each downloaded preset.** A clock or picture you added is still there when you come back to that preset.
+- **Moving backgrounds**: creatures, bubbles and sunlight can move behind your buttons. To keep them still, turn on **Turn off background motion** in Settings → Style. Motion also stops while the panel is hidden.
+- **Drag the left or right edge of the panel** to change the number of columns (5–10). The six-dot handle on the right is gone.
+- A **wider media bar** has a seek bar and 10-second skip buttons together. Official presets can also set their own panel margins and media bar position.
+- New click effect **Bubbles** and new sound **Bubbles · Two pops**.
+- The sound "Glass · Chime" is now the clearer **Glass · Touch**. If you were using it, you hear the new sound without changing anything.
+- Fixed: previews with Keep my buttons turned on showed solid buttons over presets that have their own background picture.
+- Other small fixes and stability improvements.
+
 ### 2.2.4 (2026-12-30)
 
 - New button **Caps Lock indicator** (Tools): shows at a glance whether Caps Lock is on, handy if your keyboard has no Caps Lock light. Pressing it does nothing.
