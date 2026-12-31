@@ -57,6 +57,18 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.3.2 (2027-01-01)
+
+- **Output device buttons** now mark the device in use with a **short line** and a brighter icon instead of a music note. Buttons that cycle through several devices show the current device's icon, without a line.
+- Each music card can now show or hide its **playback progress bar**. When it's off, the visualizer grows to fill the space. Change it in the button editor. The media bar stays the same.
+- **Fixed**: the number that tells similar devices apart could stick out of small buttons or downloaded themes, or cover the button name.
+- **Fixed**: with a downloaded preset, the top of Settings could show **Above the Clouds**. It now shows that preset's name, and the official downloads tab marks it **In use**.
+- **Digital clock**: you can now hide the **backing and border** behind the clock in the common area, even on light backgrounds. Change **Clock backing** in the common area window or in theme parts.
+- **Timer, stopwatch and CPU·GPU·RAM**: you can now show just the numbers, without the ring or bars. Change it in theme parts under **Clock, timer and status**.
+- Fixed text and icons being hard to see in the button editor **preview** when the theme and app colors differ in brightness.
+- Fixed the **preview** for applying a whole official preset. It now matches what you get on the panel.
+- Support for new official presets that use these features (format 6). You need this version to download upcoming format 6 presets.
+
 ### 2.3.1 (2026-12-31)
 
 - **Button transparency**: set it from 0 to 100% for the whole panel in **Style all buttons**, or for one button in **Style this button**. **Original value** goes back to the skin's own setting.
