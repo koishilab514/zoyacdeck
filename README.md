@@ -57,6 +57,14 @@ Zoyacdeck is free to use. Do not copy, modify, redistribute or sell it, or decom
 
 ## Changelog
 
+### 2.3.3 (2027-01-02)
+
+- **Turn off button slots** you don't use: right-click a slot and choose **Turn off this slot**. Its background and + sign disappear, and only the panel background shows. The button is kept as it was. To bring it back, right-click the same spot or go to Settings → **Panel** → **Manage active buttons**.
+- **Fixed**: with the **Matte black** app color, it was hard to tell whether a switch in Settings was on or off. Switches now fill in brightly when on and look hollow when off.
+- **Highlight recording**: you can now pick a game **before it's open**. The list shows apps open now and **games you played recently**, or you can type an .exe name. Games with a separate lobby, such as League of Legends, start recording when the match window appears. Change it from right-click on the button or in Settings under **Record**.
+- **Highlight recording**: after a game closes, you can still save its last moments for **3 minutes**. The button shows the time left.
+- **Fixed**: highlight recording could pick a small helper window instead of the game itself.
+
 ### 2.3.2 (2027-01-01)
 
 - **Output device buttons** now mark the device in use with a **short line** and a brighter icon instead of a music note. Buttons that cycle through several devices show the current device's icon, without a line.
